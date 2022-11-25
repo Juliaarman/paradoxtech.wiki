@@ -2,6 +2,6 @@ From what I know, Paradox Technologies is owned by a man named Kevin McFarlane. 
 
 The code he wrote concerning the merging of encapsulation and obfuscation was spectacular. 
 
-In terms of more details about Kevin, I have absolutely no idea. However I am sure that he is fairly young, early 20’s. However don’t be fooled by this man’s age, he has the mind of a technical genius, guarantee he thinks like a 40 year old.
+In terms of more details about Kevin, I have absolutely no idea. However I am sure that he is fairly young, early 20’s. However don’t be fooled by this man’s age, he is a technical genius, guarantee he thinks like a 40 year old.
 
 
